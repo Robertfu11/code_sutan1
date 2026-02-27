@@ -1,0 +1,46 @@
+{
+    "id": 9320066,
+    "text": "善名侠名MOD事件",     
+    "is_replay": 0, //是否可以重复触发
+    "auto_start_init": [1],
+    "start_trigger": false, // 是否启动就立即开始校验条件
+    "on":{   //时机
+        "round_begin_ba": 1
+    },
+    "condition":{  //条件
+        "counter.7100001>=":10, // 善名大于等于10
+		"counter.7100004>=":10 // 侠名大于等于10
+    },
+    "settlement": [    //效果 
+        {
+            "tips_resource":"", 
+            "tips_text":"",
+            "action":{
+                "card":2000904,
+				"card":2000660,
+				"card":2000907,
+				"card":2000909,
+				
+				"card":2000595,
+				"card":2000596,
+				"card":2000597,
+				"card":2000598,
+				"card":2000599,
+				
+				"card":2000660,
+				"card":2000660,
+				
+				"delay":{
+                    "id":9320066,
+                    "round": 1,
+					"loot":6900094,
+                },
+                "prompt":{
+                    "id":"9320066_prompt_01",
+                    "text":"你已是德厚流光。\n<size=+10><font=\"Title SDF\"><b>在这一阶段，定期会有人向你求助，但道高一尺魔高一丈，没有点本事或许要吃大亏的。</b></font></size>"
+                }
+            }
+        }
+
+    ]
+}

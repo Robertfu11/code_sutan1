@@ -1,0 +1,181 @@
+ {
+        "id": 9002006,
+        "name": "爱书人同盟",
+        "text": "【垂钓者】不是城内最大的书店，但绝对是最有品位、最古老的那个。而它的老板阿萨尔，也自然是最有品味、最纯粹的爱书人。",       
+        "tips": "",
+        "mapping_id":8001045,
+        "once_new":1,
+        "round_number": 1,
+        "waiting_round":0,
+        "waiting_round_end_action":[
+        ],        
+        "method_settlement": "",
+        "auto_begin": 0, 
+        "auto_result": 1,
+        "location": "商业区:3", 
+        "icon": "rite_8", 
+        "tag_tips": [
+
+        ],
+        "tag_tips_up":{
+
+        },
+        "tips_text":[
+            "你或许可以派一些特殊的盟友来说动他加入你的队伍。",
+			"抑或是提供一些特殊的物事？"
+        ],
+        "open_conditions": [
+        ],
+        "random_text":{
+            
+        },
+        "random_text_up":{
+            
+        },
+        "settlement_prior": [
+            
+        ],                
+        "settlement": [
+			
+            
+            
+
+        ],               
+        "settlement_extre": [
+			{
+                "condition": {
+                  "s3.is":2000525
+                },
+                "result_title":"你最后一次出示了借书证",
+                "result_text":"“这次我想借一本真正意义的百科全书。”你淡淡地说道。阿尔萨无奈地叹了口气：“好吧，你想让我做什么？”",
+                "result": 
+                {
+					"clean.s3":1,
+                },
+                "action": {
+                }
+            },
+			{
+                "condition": { 
+                  "s4.is": 2000680 //苏丹的猜忌
+                },
+                "result_title":"最爱书的人当然最清楚书的价值",
+                "result_text": "你带着阿尔萨，娴熟地从不引人注目的角落里找到那些违禁的书籍，他们有些不尊重神明，有些则谈论了不该谈论的历史，有些则是写了一些当下的事实——这就足以成立对当局之诋毁。\n阿尔萨一言不发地看着你指出这些，你们都清楚，在苏丹的统治下，书籍并不止是字面意义上的引火之物。\n最后，阿尔萨面无表情地同意让你“缴获”一批大逆不道的反书献给苏丹——毕竟这段时间无数人都看着你们出入各处城区淘书来着——至于阿尔萨真正的库存则在光天化日之下随他一同入住了你的府邸。\n当一个问题有了答案，人们往往就会放弃思考其他的可能性，即便是苏丹也是如此。",
+                "result": 
+                {
+                    "clean.s4":1,  //消除苏丹的猜忌
+					"card":2000171
+                },
+                "action": {
+
+                }
+            },
+            {
+                "condition": {  
+                    "s2.is":2000123 //是天才少女  
+                },
+                "result_title":"两个书痴撞一块",
+                "result_text": "阿尔萨二话不说便同意了当鲁梅拉家庭教师的请求——免费无期限常驻的类型，看在鲁梅拉兴奋到说不出话的份上，你强忍着没有戳破阿尔萨才是最大受益者这一事实。",
+                "result": 
+                {
+                    "s5+智慧":1,
+					"s2+智慧":1
+                },
+                "action": {
+                }
+            },
+            {
+                "condition": {  
+                    "any":{
+                        "s2":1,
+                        "s3":1,
+                        "s4":1
+                    }, 
+                },
+                "result_title":"无论如何，你总算是说服了他",
+                "result_text": "“我可以为你的其他追随者提供必要的协助。”阿尔萨叹了口气：“如果他们需要一些有趣的提示。”",
+                "result": 
+                {
+                    "s5+追随者":1
+                },
+                "action": {
+                }
+            }
+        ],
+        "cards_slot":
+        {
+            "s1":
+                {
+                    "condition": 
+                    {
+                        "type":"char",
+						"爱书人":1                  
+                    },
+                    "open_adsorb":0,
+                    "is_key":0,
+                    "is_empty":0,
+                    "is_enemy":0,
+                    "text":"你需要某类特殊的追随者来引见。"
+                },
+            "s2":
+                {
+                    "condition": 
+                    {
+                        
+                        "type":"char",     
+                        "any":{
+                            "is":2000123
+                        }      
+                    },
+                    "open_adsorb":0,
+                    "is_key":0,
+                    "is_empty":1,
+                    "is_enemy":0,
+                    "text":"某些特殊的人或许有助于说服阿萨尔加入你的队伍" 
+                },
+            "s3":
+                {
+                    "condition": 
+                    {
+                        "type":"item",
+                        "any":{
+                            "is":2000525
+                        }
+                    },
+                    "open_adsorb":0,
+                    "is_key":0,
+                    "is_empty":1,
+                    "is_enemy":0,
+                    "text":"某些特殊的道具或许有助于说服阿萨尔加入你的队伍"
+                },
+            "s4":
+                {
+                    "condition": 
+                    {
+                        "type":"item",
+                        "any":{
+                            "is":2000680,
+                        }
+                    },
+                    "open_adsorb":0,
+                    "is_key":0,
+                    "is_empty":1,
+                    "is_enemy":0,
+                    "text":"你或许可以借机处理一些棘手的物事"
+                },
+            "s5":
+                {
+                    "condition": 
+                    {
+                        "type":"char",
+                        "is":2000199,
+                        "书店老板":1
+                    },
+                    "open_adsorb":1,
+                    "is_key":0,
+                    "is_empty":0,
+                    "is_enemy":1,
+                    "text":"书店老板"
+                }
+        }
+    } 

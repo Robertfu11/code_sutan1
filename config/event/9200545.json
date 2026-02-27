@@ -1,0 +1,108 @@
+{
+    "id": 9200545,
+    "text": "自选诗",
+    "is_replay": 0, //是否可以重复触发
+    "auto_start": false, 
+    "start_trigger": true, // 是否启动就立即开始校验条件
+    "on": { //时机
+         "round_begin_ba": 1
+    },
+    "condition": { //条件
+    "all":{
+    }
+    },
+    "settlement": [ //效果 
+    {
+        "tips_resource":"", 
+        "tips_text":"",
+        "action":
+		{
+            "option": 
+			{
+                "id":"9200545_option_0",
+                "text": "哈桑火急火燎地找到你：“[player.name]，可你说我究竟要写什么类型的诗歌呢？”",
+                "icon":["cards/2000460",null,"cards/2000001"],
+                "items": 
+				[
+                    {
+                        "text": "爱情诗",
+                        "tag": "op1"
+                    },
+                    {
+                        "text": "史诗",
+                        "tag": "op2"
+                    },
+                    {
+                        "text": "讽刺诗",
+                        "tag": "op3"
+                    },
+                    {
+                        "text": "预言诗",
+                        "tag": "op4"
+                    },
+                    {
+                        "text": "都可以",
+                        "tag": "op5"
+                    }
+                ]
+            },
+            "case:op1": 
+			{
+				"prompt": 
+					{
+                        "id":"9200545_prompt_1",
+                        "text": "“都说诗人的笔杆赛过丘比特的箭”你朝哈桑眨了眨眼：“为什么不写一首爱情诗呢？”",
+                        "icon":["cards/2000460",null,"cards/2000001"],
+                    },
+				"rite": 5000105,
+                "event_off": 9200545
+            },
+            "case:op2": 
+			{
+				"prompt": 
+					{
+                        "id":"9200545_prompt_2",
+                        "text": "“既是为了过去，也是为了将来”你朝哈桑眨了眨眼：“为什么不写一首史诗呢？”",
+                        "icon":["cards/2000460",null,"cards/2000001"],
+                    },
+				"rite": 5000106,
+                "event_off": 9200545
+            },
+			"case:op3": 
+			{
+				"prompt": 
+					{
+                        "id":"9200545_prompt_3",
+                        "text": "“人生近看是悲剧，远看却是喜剧。”你朝哈桑眨了眨眼：“为什么不写一首讽刺诗呢？”",
+                        "icon":["cards/2000460",null,"cards/2000001"],
+                    },
+				"rite": 5000107,
+                "event_off": 9200545
+            },
+			"case:op4": 
+			{
+                "prompt": 
+					{
+                        "id":"9200545_prompt_4",
+                        "text": "“万般皆是命，半点不由人。”你朝哈桑眨了眨眼：“为什么不写一首预言诗呢？”",
+                        "icon":["cards/2000460",null,"cards/2000001"],
+                    },
+				"rite": 5000108,
+                "event_off": 9200545
+            },
+			"case:op5": 
+			{
+				"prompt": 
+					{
+                        "id":"9200545_prompt_5",
+                        "text": "“生活就像一盒巧克力，你永远不知道下一颗是什么味道。”你朝哈桑眨了眨眼：“诗歌也一样，何必强求呢？”",
+                        "icon":["cards/2000460",null,"cards/2000001"],
+                    },
+				"loot": 6000058,
+                "event_off": 9200545
+            }
+        }
+    }
+
+]
+}

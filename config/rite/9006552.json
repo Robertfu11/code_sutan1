@@ -1,0 +1,191 @@
+ {
+        "id": 9006552,
+        "name": "护卫商队",
+        "text": "有个商队的老板最近得罪了人，所以他的运输计划被“意外地”流落到黑街上，听闻此事的商人痛哭流涕地向你求救。",       
+        "tips": "",
+        "once_new":0,
+        "round_number": 1,
+        "waiting_round":5,
+        "waiting_round_end_action":[
+            {
+                "condition": {
+                },
+                "result_title":"",
+                "result_text": "",
+                "result": 
+                {
+                },
+                "action": {
+                    "prompt":{
+                        "id":"9006552_prompt_01",
+                        "text":"“你甚至不愿意叫我一声教父。”"
+                    },
+                    "event_on":9320068 //重复刷
+                }
+            }
+        ],        
+        "method_settlement": "",
+        "auto_begin": 0,
+        "auto_result": 0,
+        "location": "野外:[1,6]", 
+        "icon": "rite_17", 
+        "tag_tips": [
+        ],
+        "tag_tips_up":{
+            "tips":["战斗"],
+            "type":"fight_result"
+        },
+        "tips_text":[
+            "如果派遣恰当的人去处理此事，说不定无需发生战斗。",
+            "当然你也可以选择置之不理。"
+        ],
+        "open_conditions": [
+        ],
+        "random_text":{
+        },
+        "random_text_up":{  
+            "r1":{
+                "text":"你决心出兵护卫，但一切能如你所愿吗？",
+                "type":"fight_result",
+                "type_tips":"你的骰子数受对方的战斗的影响。",
+                "low_target": 3,
+                "low_target_tips": "你至少3点成功才有所收获。"
+            }
+        },
+        "settlement_prior": [
+        ],                
+        "settlement": [
+            {
+                "condition": {
+					"s2":1
+                },
+                "result_title":"你的友谊足抵赤金",
+                "result_text": "在黑街，没有人敢弃绝你的友谊，所有人都铭记你的恩惠。\n[s2.name]扬起你的旗帜，而后吊儿郎当地坐在商队马车的顶棚，对于盗匪而言，这远比苏丹的精兵还要管用。\n商人们则是感激涕零地献上行商的分成与压箱底的财宝——哪怕他知道这些盗匪团和你也有着千丝万缕的关系",
+                "result": 
+                {    
+                    "coin":5,
+                    "card": 2000038, //2级秘密情报
+                    "card":[2000602,"已拥有+1"], //商队的饰品
+                    "counter+7100001":1, //善名+1
+					"counter+7100004":1, //侠名+1     
+                },
+                "action": { 
+                    "event_on":9320068 //重复刷        
+                }
+            },
+			{
+                "condition": {
+					"!s2":1
+                    "r1:战斗-e(战斗)>=":[3,5]
+                },
+                "result_title":"睁大你的狗眼看看",
+                "result_text": "你没费什么劲就杀光了所有盗匪团，行商的货物则卖了个好价钱。",
+                "result": 
+                {    
+                    "clean.s1":1,
+                    "card":[2000602,"已拥有+1"], //商队的饰品
+                    "counter+7100001":1, //善名+1
+					"counter+7100004":1, //侠名+1     
+                },
+                "action": { 
+                    "event_on":9320068 //重复刷        
+                }
+            },
+            {
+                "condition": {
+					"!s2":1
+                    "r1:战斗-e(战斗)<":[3,5]
+                },
+                "result_title":"此路是我开",
+                "result_text": "幸好你在黑街还算得上是个人物，除了沦为黑街的笑柄外，盗匪们并未为难你和你的部队，但商队们可并没有那么幸运了。",
+                "result": 
+                {    
+                    "s3+equip":2000098, //盟友受伤
+                    "s4-战斗":3, //部队战斗-3
+                    "counter-7100004":3 //侠名-3    
+                },
+                "action": { 
+                    "event_on":9320068 //重复刷        
+                }
+            }
+        ],               
+        "settlement_extre": [
+        ],
+        "cards_slot":
+        {
+            "s1":
+                {
+                    "condition": 
+                    {
+                        "is":2000660,
+						//"is":2000904,
+                    },
+                    "open_adsorb":1,
+                    "is_key":0,
+                    "is_empty":0, // 不能为空
+                    "is_enemy":1, 
+                    "text":"一群行事无羁的罪犯们，对商队满怀觊觎"
+                },
+            "s2":
+            {
+                "condition": 
+                {
+                    "type":"char"
+					"any":{
+						"all":{
+                            "隐匿>=":5,
+							"已装备<":1,
+                        },
+                        "is":2000113,
+                    }
+                },
+                "open_adsorb":0,
+                "is_key":0,
+                "is_empty":1, // 能为空
+                "is_enemy":0, 
+                "text":"一些在黑街吃得开的人或许能将危机扼杀在萌芽之中。"
+            },
+            "s3":
+                {
+                    "condition": 
+                    {
+                        "type":"char"
+                    },
+                    "open_adsorb":0,
+                    "is_key":0,
+                    "is_empty":0,
+                    "is_enemy":0,
+                    "text":"你可以亲自，或派遣任意追随者率队护卫"
+            },
+            "s4":
+                {
+                    "condition": 
+                    {
+                        "部队":1,
+                        "any":{
+                            "type":"item",
+                            "type":"char",
+                            "is":"2000554" //部队行尸
+                        }
+                    },
+                    "open_adsorb":0,
+                    "is_key":0,
+                    "is_empty":1,
+                    "is_enemy":0,
+                    "text":"你最好拥有一支军队，用以迎击盗匪"
+            },
+            "s5":
+                {
+                    "condition": 
+                    {
+                        "type":"item",
+                        "cost.消耗品=":1
+                    },
+                    "open_adsorb":0,
+                    "is_key":0,
+                    "is_empty":1,
+                    "is_enemy":0,
+                    "text":"有些道具能在战斗中派上用场"
+            }
+        }
+    } 

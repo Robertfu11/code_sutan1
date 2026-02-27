@@ -1,0 +1,20 @@
+    {
+	"experience": {
+        "id": 3021064,
+        "name": "经验",
+        "code": "experience",
+        "type": "buff",
+        "text": "历经磨炼后的直觉判断和条理。",
+        "tips": "",
+        "resource": "tag_27",
+        "can_add": 1,
+        "can_visible": 1,
+        "can_inherit": 1,
+        "can_nagative_and_zero": 0,
+        "fail_tag": [],
+        "tag_vanishing": 0,
+        "tag_sfx": "",
+        "tag_rank": 10,
+        "attributes": {}
+    }
+	}

@@ -1,0 +1,131 @@
+ {
+        "id": 5000103,
+        "name": "阿图娜尔的请求",
+        "text": "“大人，人们的眼睛总是贪婪而易倦的。若无新奇的恩典，他们很快就会忘记阿图娜尔脚踝颤动时的频率……”\n她不安地交叠着双手，向你发出邀请——帮助她，让她重新成为那个令整座城市屏息的、颤栗的梦幻。",       
+        "tips": "",
+        "mapping_id":8001213, 
+        "once_new":1,
+        "round_number": 1,
+        "waiting_round":0,
+        "waiting_round_end_action":[
+        ],
+        "method_settlement": "",
+        "auto_begin": 0,
+        "auto_result":0,
+        "location": "自宅:[2,12]", 
+        "icon": "rite_12", 
+        "tag_tips": [
+        ],
+        "tag_tips_up":{
+        },
+        "tips_text":[
+            "你提供的装备的魅力之和不能小于5点",
+            "装备被销毁,阿图娜尔升银",
+            "魅力+1 体质+1 社交+1",
+            "每次身心的洗礼，都会抹除她身上旧有的‘纵欲印记’，等待你重新刻画"
+        ],
+        "open_conditions": [
+            {
+                "condition": {
+                    "counter.7100003>=":5,
+                    "f:s2.魅力+s3.魅力>=":5
+                },
+                "tips": "你的权势不能小于5点。装备的魅力之和不能小于5。"
+            }
+        ],
+        "random_text":{
+        },
+        "random_text_up":{
+        },
+        "settlement_prior": [
+        ],                
+        "settlement": [
+            {
+                "guid":"5fcadfed-3c14-448b-b441-f997b0bf4b2d",
+                "condition":
+                {
+                },
+                "result_title":"",
+				"result_text": "冰冷的白银首饰层层覆盖在她如象牙般细腻的肌肤上，每一枚青铜坠子的垂落，都像是某种神圣的加冕。\n阿图娜尔静静地站立着，那股曾经的甜腻香气已然散去，取而代之的是金属与体温交织出的清冷余韵。金钱堆砌出的枷锁并没有掩盖她的光芒，反而将她的美裁剪得更加锐利、富有侵略性。\n她睁开眼，瞳孔中映照着银质的寒光，她知道，现在的自己已不再是随处可见的玩物，而是你亲手雕琢出的为之疯狂的幻梦。她已准备好用这副重塑后的美丽躯壳，去收割整座城市的目光。",
+                "result": 
+                { 
+                    "clean.s2":1,
+                    "clean.s3":1,
+                    "s1+魅力":1,
+                    "s1+体魄":1,
+                    "s1+社交":1,
+                    "s1-纵欲的痕迹":1,
+                    "s1.uprare":1,
+                    "counter=7000079":0,
+                    "counter+7000080":1 //记录舞姬的提升                      
+                },
+                "action":
+                {
+                    "event_on":5300325
+                }
+            }
+        ],                
+        "settlement_extre": [        
+        ],
+        "cards_slot":
+        {
+            "s1":
+            {
+                "guid":"2b5a4d33-b4d2-4068-9863-f391a66137f0",
+                "condition":
+                {   
+                    "type":"char",
+                    "is":2000129 //舞姬
+                },
+                "open_adsorb":0,
+                "is_key":0,
+                "is_empty":0,
+                "is_enemy":0,
+                "text":"美丽的舞姬"
+            },
+            "s2":
+            {
+                "guid":"37c4776a-4dd2-41d8-990d-49aa2bc524e4",
+                "condition":
+                {   
+                    "type":"item",
+                    "装备":1,
+                    "rare=":3
+                },
+                "open_adsorb":0,
+                "is_key":0,
+                "is_empty":0,
+                "is_enemy":0,
+                "text":"一件能够提升魅力的白银品级装备"
+            },
+            "s3":
+            {
+                "guid":"9056b728-294c-4446-9605-5ed24b02f7e8",
+                "condition":
+                {   
+                    "type":"item",
+                    "装备":1,
+                    "rare=":2
+                },
+                "open_adsorb":0,
+                "is_key":0,
+                "is_empty":0,
+                "is_enemy":0,
+                "text":"一件能够提升魅力的青铜品级装备"
+            },
+            "s4":
+            {
+                "guid":"a0fcd829-9565-433a-97c6-91fb5b348486",
+                "condition":
+                {   
+                    "type":"item",
+                    "cost.金币":10
+                },
+                "open_adsorb":0,
+                "is_key":0,
+                "is_empty":0,
+                "is_enemy":0,
+                "text":"10枚金币"
+            }
+        }
+    } 

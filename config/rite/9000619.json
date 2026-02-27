@@ -1,0 +1,142 @@
+ {
+        "id": 9000619,
+        "name": "开卷有益",
+        "text": "你知道一切谜题的答案，都可以在历史和书中找到，而你的身边就有着一本行走的史书。",       
+        "tips": "",
+        "mapping_id":8001225,
+        "once_new":0,
+        "round_number": 1,
+        "waiting_round":1, 
+        "waiting_round_end_action":[ //仪式没有处理，自动关闭后
+        ],
+        "method_settlement": "",
+        "auto_begin": 0, 
+        "auto_result": 0, //自动执行
+        "location": "商业区:[4,5]", 
+        "icon": "rite_16",  
+        "tag_tips": [
+        ],
+        "tag_tips_up":{
+        },
+        "tips_text":[
+        ],
+        "open_conditions": [  
+        ],
+        "random_text": {
+        },
+        "random_text_up":{
+        },
+        "random_effect": {          
+        },
+        "settlement_prior": [
+        ],                
+        "settlement": [
+			{
+				"condition": {
+					"s1.is":2000063 //是扎齐伊
+                },
+                "result_title":"最后的最后的最后的解惑",
+                "result_text": "在扎齐伊仰慕的目光中，阿萨尔唾沫横飞地完成了这次授业——更少不了的是塞给他一堆“当代年轻贵族必读书目”。",
+                "result": 
+                { 
+                    "s1+智慧":1
+                },
+                "action": {
+
+                }
+			},
+			{
+				"condition": {
+					"s1.is":2000123 //是天才少女
+                },
+                "result_title":"当你遇到一个渴望拖堂的学生",
+                "result_text": "阿尔萨和鲁梅拉相谈甚欢，在灰尘飞扬的书库里度过了一个愉快的下午。",
+                "result": 
+                { 
+                    "s1+智慧":1
+                },
+                "action": {
+
+                },
+			},
+			{
+				"condition": {
+					"s1.is":2000774 //是阿鲁米娜
+                },
+                "result_title":"大小姐的必修课",
+                "result_text": "付出了好几个牙印的代价后，你总算是把阿鲁米娜送到阿萨尔的课堂上了，临走前她还不忘狠狠地瞪了你一眼。\n不出所料，阿尔萨的课堂并不存在花道、茶道、姬发式以及“哦~呵呵呵呵呵”式的女王三段笑教学——有的只有七项洁净礼（从玫瑰水漱口到焚香更衣）、十二银匙礼仪以及终极无聊的纹章学。\n一天过去，阿鲁米娜最明显的进步在于——你再也没法预料她什么时候会飞扑给你一口了。",
+                "result": 
+                { 
+                    "s1+社交":1
+                },
+                "action": {
+
+                },
+			},
+			{
+				"condition": {
+					"s1.is":2000019 //是热娜
+                },
+                "result_title":"艺术生的历史课",
+                "result_text": "“哦，您的博学真是令我受益匪浅”热娜丢下一脸困惑的阿尔萨冲向了珠宝工作台。",
+                "result": 
+                { 
+                    "s1+灵感":2
+                },
+                "action": {
+
+                },
+			},
+            {
+				"condition": {
+					"s1.is":2000460 //是哈桑
+                },
+                "result_title":"山羊的平方",
+                "result_text": "阿尔萨和哈桑相处得很愉快，直到哈桑把阿尔萨亲切地比喻成一头老山羊——羊肉炉则咩咩地发出了不合时宜地附和声。",
+                "result": 
+                { 
+                    "s1+灵感":2
+                },
+                "action": {
+
+                },
+            }
+        ],                
+        "settlement_extre": [
+        ],
+        "cards_slot":
+        {
+            "s1":
+            {
+                "condition":
+                {
+                    "any":{
+                        "is":2000460,
+						"is":2000019,
+						"is":2000123,
+						"is":2000063,
+						"is":2000774,
+                    },      
+                },
+                "open_adsorb":0,
+                "is_key":0,
+                "is_empty":0,
+                "is_enemy":0,
+                "text":"一个急需灵感或是单纯渴望知识的人"
+            },
+            "s2":
+            {
+                "condition":
+                {
+                    "type":"char",
+                    "is":2000199,
+                    "书店老板":1     
+                },
+                "open_adsorb":0,
+                "is_key":0,
+                "is_empty":0,
+                "is_enemy":0,
+                "text":"一本行走的史书"
+            }
+        }
+    } 

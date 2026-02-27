@@ -1,0 +1,28 @@
+{
+    "id": 9300201,
+    "text": "监听使用纵欲卡（再利用）",     
+    "is_replay": 0, //是否可以重复触发
+    "auto_start_init": [1],
+    "start_trigger": false, // 是否启动就立即开始校验条件
+    "on":{   //时机
+        "card_clean":[2010005,2010006,2010007,2010008] //使用任意一张纵欲卡
+    },
+    "condition":{  //条件
+        
+    },
+    "settlement": [    //效果 
+        {
+            "tips_resource":"", 
+            "tips_text":"",
+            "action":{
+				//"prompt":{
+                       // "id":"9300201_prompt_1",
+                        //"text":"我是來debug的，你用了纵欲卡。",
+                        //"icon":"cards/2000001"
+                    //},
+                "counter+9000342":1
+            }
+        }
+
+    ]
+}

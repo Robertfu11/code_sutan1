@@ -1,0 +1,130 @@
+ {
+        "id": 5000104,
+        "name": "阿图娜尔的请求II",
+        "text": "阿图娜尔已经不满足于仅仅银色的侍奉。她渴望变得更具影响力，用她那逐渐成熟的肉体和权势为你攫取更多。当然，这需要你投入一点‘昂贵’的代价来精装修剪这件艺术品。",
+        "tips": "",
+        "mapping_id":8001213, 
+        "once_new":1,
+        "round_number": 1,
+        "waiting_round":0,
+        "waiting_round_end_action":[
+        ],
+        "method_settlement": "",
+        "auto_begin": 0,
+        "auto_result":0,
+        "location": "自宅:[2,12]", 
+        "icon": "rite_12", 
+        "tag_tips": [
+        ],
+        "tag_tips_up":{
+        },
+        "tips_text":[
+            "你提供的装备的魅力之和不能小于7点",
+            "装备被销毁,阿图娜尔升金",
+            "魅力+2 体质+1 社交+2",
+            "由于身心的彻底重塑，你可以再次在她身上刻下‘纵欲’的印记"
+        ],
+        "open_conditions": [
+            {
+                "condition": {
+                    "counter.7100003>=":10,      
+                    "f:s2.魅力+s3.魅力>=":7
+                },
+                "tips": "你的权势不能小于10点。装备的魅力之和不能小于7。"
+            }
+        ],
+        "random_text":{
+        },
+        "random_text_up":{
+        },
+        "settlement_prior": [
+        ],                
+        "settlement": [
+            {
+                "guid":"dbc1dcde-7cf4-4e1a-9619-d9e01a3c2ecc",
+                "condition":
+                {
+                },
+                "result_title":"",
+				"result_text": "那些如蝉翼般轻盈的细金流苏，顺着她的锁骨与腰际垂落，几乎感觉不到重量，却在每一寸红粉的软肉上留下了若有若无的清冷触感，与其说是饰品，倒不如说是几缕被凝固的月光。\n阿图娜尔轻轻呼吸，那些精巧至极的宝石微链便随之起伏，发出细碎得几乎听不见的碰撞声，在大理石的映照下，将她的胴体衬托出一种近乎神圣的淫靡感。\n你抬起她的下巴，发现她已学会了如何利用这些微小的震颤来收割目光——她是你亲手雕琢出的、最脆弱也最华丽的幻梦，正开得愈发不可收拾。",
+                "result": 
+                { 
+                    "clean.s2":1,
+                    "clean.s3":1,
+                    "s1+魅力":2,
+                    "s1+体魄":1,
+                    "s1+社交":2,
+                    "s1.uprare":1,  //升级稀有度
+                    "s1=图片":1,  //更换立绘为第二张
+                    "s1-纵欲的痕迹":1,
+                    "counter=7000079":0                      
+                },
+                "action":
+                {
+                }
+            }
+        ],                
+        "settlement_extre": [        
+        ],
+        "cards_slot":
+        {
+            "s1":
+            {
+                "guid":"e504015b-a597-4109-9969-bb3f513f629d",
+                "condition":
+                {   
+                    "type":"char",
+                    "is":2000129 //舞姬
+                },
+                "open_adsorb":0,
+                "is_key":0,
+                "is_empty":0,
+                "is_enemy":0,
+                "text":"阿图娜尔希望更进一步"
+            },
+            "s2":
+            {
+                "guid":"b87883be-6d29-4681-836e-65b388f20478",
+                "condition":
+                {   
+                    "type":"item",
+                    "装备":1,
+                    "rare=":4
+                },
+                "open_adsorb":0,
+                "is_key":0,
+                "is_empty":0,
+                "is_enemy":0,
+                "text":"一件能够提升魅力的黄金品级装备"
+            },
+            "s3":
+            {
+                "guid":"c43b3696-d450-40db-a080-35b6df81d09a",
+                "condition":
+                {   
+                    "type":"item",
+                    "装备":1,
+                    "rare=":4
+                },
+                "open_adsorb":0,
+                "is_key":0,
+                "is_empty":0,
+                "is_enemy":0,
+                "text":"一件能够提升魅力的黄金品级装备"
+            },
+            "s4":
+            {
+                "guid":"33ca714e-8ded-4c36-a8a5-d3eb772d449b",
+                "condition":
+                {   
+                    "type":"item",
+                    "cost.金币":15
+                },
+                "open_adsorb":0,
+                "is_key":0,
+                "is_empty":0,
+                "is_enemy":0,
+                "text":"15枚金币"
+            }
+        }
+    } 

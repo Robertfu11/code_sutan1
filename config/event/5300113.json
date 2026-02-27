@@ -1,0 +1,37 @@
+{
+    "id": 5300113,
+    "text": "虚荣心",     
+    "is_replay": 1, //是否可以重复触发
+    "auto_start_init": [1],
+    "start_trigger": false, // 是否启动就立即开始校验条件
+    "on":{   //时机
+        "round_begin_ba":1
+    },
+    "condition":{  //条件
+		"any":{
+            "hand_have.2010005":1,  //手牌中有石纵欲卡
+            "hand_have.2010006":1   //手牌中有铜纵欲卡
+			"hand_have.2010007":1   //手牌中有银纵欲卡
+        },
+		"counter.9000342>=":1  //消除过纵欲卡
+    },
+    "settlement": [    //效果 
+        {
+            "tips_resource":"", 
+            "tips_text":"",
+            "action":{
+                "rite":5000650,
+				"success":{
+                    "prompt":{
+                        "id": "5300113_prompt_01",
+                        "text":"你近期的活跃引起了一位美丽贵妇的兴趣，她邀请你务必去她家一趟，有要事相商。",
+                        "icon":"cards/2000055"
+                    },
+                    "counter+7000057":1,
+                    "event_off":5300113
+                }
+				
+            }
+        }
+    ]
+}
