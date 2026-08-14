@@ -1,0 +1,84 @@
+ {
+        "id": 9006518,
+        "name": "编修之苦",
+        "text": "如你和那位女导师约定那般，鲁梅拉每日清晨便乘上马车，前往宫廷图书馆参与那晦涩而庞杂的编修工作。那些古老的羊皮卷轴里，正散发出名为堕落的芬芳。",       
+        "tips": "",
+        "mapping_id":8001008,
+        "once_new":1,
+        "round_number": 1,
+        "waiting_round":0,
+        "waiting_round_end_action":[
+        ],        
+        "method_settlement": "",
+        "auto_begin": 0, 
+        "auto_result": 0,
+        "location": "宫廷:[7,10]", 
+        "icon": "rite_7", 
+        "tag_tips": [        
+        ],
+        "tag_tips_up":{
+        },
+        "tips_text":[
+        ],
+        "open_conditions": [
+        ],
+        "random_text":{
+        },
+        "random_text_up":{
+        },
+        "settlement_prior": [
+        ],                
+        "settlement": [
+            {
+                "guid":"6d0c1ff6-f5d6-4531-b4a9-91885ab2d074",
+                "condition": {
+                    "counter.7000136<=":1
+                },
+                "result_title":"初步洗礼",
+                "result_text": "鲁梅拉很好地完成了今日的工作。当你审阅她带回的抄件时，能轻易从她闪烁的眼神中读出某种新奇的兴奋。那些关于古代祭祀仪轨的文字，似乎为这名少女开启了一扇她从未想象过的、通往欲望深渊的大门。",
+                "result": 
+                {
+                    "coin":1,
+                    "counter+7000136":1
+                },
+                "action": {
+                    "rite":9006518
+                }
+            },
+            {
+                "guid":"bf04d2c6-7562-47ec-a619-b469731557d5",
+                "condition": {
+                    "counter.7000136>":1
+                },
+                "result_title":"",
+				"result_text": "鲁梅拉很好地完成了今天的工作，但她归家时的神色显得愈发不安与亢奋。她的双眼由于长时间阅读那些禁忌文字而微微泛红，跪在你脚边汇报时，呼吸频率也比往常乱了几分。她像一只窥探到主人宝库、却又拼命克制兴奋感的小狗，在你膝头蹭着，似乎在那些古代淫词的残篇里找到了足以令她神魂颠倒的线索。\n你端起茶盏，假装没有察觉她那微微濡湿的裙角和眼中那抹被诱导出的淫靡。",
+                "result": 
+                {
+                    "coin":1
+                },
+                "action": {
+                    "event_on":9320025 //激活发现的诱惑弹框
+                }
+            }
+        ],               
+        "settlement_extre": [
+
+        ],
+        "cards_slot":
+        {
+            "s1":
+                {
+                    "guid":"5fc6cc73-65c4-41e3-af1d-be0db0c60bb7",
+                    "condition": 
+                    {
+                        "type":"char",
+                        "is":2000123
+                    },
+                    "open_adsorb":0,
+                    "is_key":0,
+                    "is_empty":0,
+                    "is_enemy":0,
+                    "text":"鲁梅拉正在那些禁忌卷轴中越陷越深"
+                }
+        }
+    } 
